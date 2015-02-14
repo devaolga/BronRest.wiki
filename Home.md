@@ -3,7 +3,7 @@ Nowadays most of organizational questions can be solved and arranged online. And
 
 Team members:
 * Olga Stepanova
-* Julia
+* Julia Sannikova
 * Roman Shumailov
 
 ---
