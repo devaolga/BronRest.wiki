@@ -13,5 +13,5 @@ Team members:
 ---
 
 ### Phase 1
-* Every team member added file to the code repo and edited another's team member's file.
+* Every team member added file to the code repo and edited another team member's file.
 * Designed [prototype](https://github.com/devaolga/BronRest/wiki/Prototype)
