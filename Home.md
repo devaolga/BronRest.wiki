@@ -1,1 +1,1 @@
-Welcome to the BronRest wiki!
+[1. Prototype](Prototype)
