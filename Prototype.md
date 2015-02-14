@@ -1,22 +1,22 @@
 # User views:
 ### Main page
 
-By default will be selected tomorrow evening reservation time. User will be able to specify necessary details and find desired restaurant. Restaurants will be clickable. 
+On main page user will see grid of restaurants with photographs on the right side, and on the left list of filters that allow user to properly choose restaurants according to date, time, place, kitchen, even a specific restaurant. By default will be selected next day evening reservation time. User will be able to specify necessary details and find desired restaurant. Restaurants will be clickable. 
 
 <img src="https://github.com/devaolga/BronRest/blob/master/dosc/index.png" alt="index" height="600" width="625">
 
 ### Table selection
 
-By default some free table will be selected. User can select table by clicking on it. Time and date are editable - table information will be updated accordingly.
+User can get to this page after choosing a restaurant. Here he can pick a table according to his needs (also he can change date/time if needed). By default some free table will be selected(blue color). User can select table by clicking on it. Time and date are editable - table information will be updated accordingly.
 
 <img src="https://github.com/devaolga/BronRest/blob/master/dosc/select_table.png" alt="select_table" height="600" width="625">
 
 ### Contact details
-If user is logged in - fields will be prefilled. Reservation is possible without registration as well.
+This is the page where user gets after clicking "submit" on table reservation page. If user is logged in - contact information fields will be prefilled. Reservation is possible without registration as well.
 <img src="https://github.com/devaolga/BronRest/blob/master/dosc/user_details.png" alt="user_details" height="600" width="625">
 
 ### Confirmation
-All reservation details are shown and user confirms reservation by clicking "Submit".
+This is the last page of restaurant table booking. All reservation details are shown and user confirms reservation by clicking "Submit".
 
 <img src="https://github.com/devaolga/BronRest/blob/64b58a563668e06da2dd736dd83f8f026262ae13/dosc/confirmation.png" alt="confirmation" height="600" width="625">
 
@@ -39,5 +39,5 @@ Restaurants can update their contact details
 <img src="https://github.com/devaolga/BronRest/blob/master/dosc/edit_restaraunt.png" alt="edit_restaraunt" height="600" width="625">
 
 ### Table management
-Restaurant can end booking of table or book it manually.
+Restaurant can end booking of table or book it manually(i.e if someone didn't show up for booking up or if the table got free).
 <img src="https://github.com/devaolga/BronRest/blob/master/dosc/table_management.png" alt="signup" height="600" width="625">
