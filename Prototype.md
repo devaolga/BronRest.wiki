@@ -18,7 +18,7 @@ If user is logged in - fields will be prefilled. Reservation is possible without
 ### Confirmation
 All reservation details are shown and user confirms reservation by clicking "Submit".
 
-<img src="https://github.com/devaolga/BronRest/blob/master/dosc/confirmation.png" alt="confirmation" height="600" width="625">
+<img src="https://github.com/devaolga/BronRest/blob/64b58a563668e06da2dd736dd83f8f026262ae13/dosc/confirmation.png" alt="confirmation" height="600" width="625">
 
 ### Sign up
 User can choose to sigup (to be able to see history of reservations).
