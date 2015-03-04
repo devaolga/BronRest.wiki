@@ -15,3 +15,7 @@ Team members:
 ### Phase 1
 * Every team member added file to the code repo and edited another team member's file.
 * Designed [prototype](https://github.com/devaolga/BronRest/wiki/Prototype)
+* Designed [project plan](https://github.com/devaolga/BronRest/wiki/Plan)
+
+### Phase 2
+* Uploaded project to test environment
