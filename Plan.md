@@ -64,6 +64,8 @@ For tasks division and assigning we will be using git issue tracker system.
 
 ### Functional
 * Project development started
+
+### Usage of development technics
 * [Connection with database enabled](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas) (Roman)
 * [Database data presentation (incl. JOIN)](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas) (Roman)
 * [Aggregated data presentation (i.e GROUP BY)](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas)
