@@ -1,9 +1,7 @@
 # NOTES
 * Make cancel button in table reservation process pages
 * Make footer with contact information
-* Change restaurant table management prototype
 * Default booking through our web service on arbitrary day books table for full restaurant workday (resto opening time - closing time). If in future restaurants will prefer another layout, this is negotiable.
-* We need opening and closing time of restos in db
 
 # Tehnoloogiad ja kodeerimiskeeled
 ### Framework
@@ -45,10 +43,13 @@ For tasks division and assigning we will be using git issue tracker system.
 # Project plan by phases
 
 ## Applicable to every phase
-* (X)HTML validation (1p)
-* CSS validation (1p)
+* [(X)HTML validation (1p)](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus)
+* [CSS validation (1p)](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus)
 * Design, content, JavaScript, server-side, database must be separated (1p)
-* Follow MVC pattern
+* Follow [MVC](http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) pattern
+* [POST, GET, PUT, HEAD etc. proper usage](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
+* [URIs proper usage](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
+* Try to develop in a way that main functionality will work without JavaScript on every phase
 
 ## Phase 1
 * Git repository set up
@@ -62,49 +63,64 @@ For tasks division and assigning we will be using git issue tracker system.
 * Database is designed
 
 ### Functional
-* Authentication system implemented (Our own registration system, 3rd party authentication (facebook)) (Olga)
-* Basic design of all webapp pages (Julia)
-* Connection with database enabled (Roman)
+* Project development started
+* [Connection with database enabled](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas) (Roman)
+* [Database data presentation (incl. JOIN)](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas) (Roman)
+* [Aggregated data presentation (i.e GROUP BY)](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas)
 
-### Usage of development technics
-* For database include JOIN and aggregation (i.e GROUP BY) usage (Roman)
-* JavaScript (Olga)
-* Authentification (Olga)
-* Ajax (if not done push technology) (?)
-* Disconnected usage? (?)
-* Optimization (caching of restaurants' info, PHP) (?)
-* Ajax viited (bookmarks) ? (?)
-* Meldimine ? (?)
-* Automated test (Roman/Olga/Julia)
-* Performance testing (Roman/Olga/Julia)
-
-## Phase 3 (Olga is on vacation in Italy an we all are very jealous)
+## Phase 3
 
 ### Functional
-* Implement user profile editing (also connection with database)
-* Try to implement proper password handling
+* Authentication system implemented (Our own registration system, 3rd party authentication (facebook)) (Olga)
+* Basic design of all webapp pages (Julia)
+* Implement main design of main page
 * Implement restaurants grid display on main page
 * Implement restaurants filtering on main page
 * Make restaurants clickable
-* Implement main design of main page
-* Implement main design of booking (basic, without JavaScript) 1st phase (including restaurant description + Google Maps and filtration)
-* Implement 2nd phase booking page (with automatic prefilling in case user is logged in)
-* Implement 3rd phase booking confirmation page (APC cache)
+
+### Usage of development technics
+* JavaScript usage (Olga)
+* [Authentification](https://courses.cs.ut.ee/2015/vl/spring/Main/Autentimine) (Olga)
+* [Data push](https://courses.cs.ut.ee/2015/vl/spring/Main/AndmeteSurumine)
+* [Ajax](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX)
 
 ## Phase 4
 
 ### Functional
-* Implement restaurant profile editing
-* Implement different restaurant table management (change prototype as well, see paper attachment)
+* Implement user profile editing (also connection with database)
+* Implement main design of booking (basic, without JavaScript) 1st phase (including restaurant description + Google Maps and filtration)
+* Implement 2nd phase booking page (with automatic prefilling in case user is logged in)
+* Implement 3rd phase booking confirmation page (APC cache)
 
-### Development technics
-* Data push technology (Tables dashboard for restaurants workers, when table gets booked in real-time they get push notification, may be done with AJAX)
+### Usage of development technics
+* [Partial disconnected usage](https://courses.cs.ut.ee/2015/vl/spring/Main/Offline)
+* [Optimization](https://courses.cs.ut.ee/2015/vl/spring/Main/Optimeerimine) (caching of restaurants' info, PHP)
+* [Ajax viited](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX) (bookmarks)
+* Meldimine (Pärast sisselogimist suunatakse kasutajat lehele, kuhu ta minna soovis
+* Data available only to those logged in must exist
 
 ## Phase 5
 
+### Functional
+* Implement filtering
+* Implement autofill of data on booking if user is logged in
+* Implement restaurant profile editing
+
+### Technics
+* Automated test (Olga)
+* Performance testing (Olga)
+
 ## Phase 6
-* Performance and automated testing (full)
-* Security and blah-blah-blah (c) Olga
+
+### Functional
+* Implement restaurant table management
+* Implement feedback
+* Support different devices, resolutions and browsers
 
 ## Phase 7
-* Sell for $72,000,000
+
+### Functional
+* Main functionality must work without JavaScript
+* Back-Forward proper browser buttons
+* Performance and automated testing (full)
+* Also reserved as phase to complete everything that was undone due to any reasons
