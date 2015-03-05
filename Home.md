@@ -19,3 +19,5 @@ Team members:
 
 ### Phase 2
 * Uploaded project to test environment
+* Started project development
+* Set up database connection ([data saving to db enabled](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas))
