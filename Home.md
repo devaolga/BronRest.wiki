@@ -18,6 +18,5 @@ Team members:
 * Designed [project plan](https://github.com/devaolga/BronRest/wiki/Plan)
 
 ### Phase 2
-* Uploaded project to test environment
+* Set up [test environment](http://restobook.azurewebsites.net/) and uploaded project there (in whatever state it is)
 * Started project development
-* Set up database connection ([data saving to db enabled](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas))
